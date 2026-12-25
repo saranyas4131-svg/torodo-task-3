@@ -1,0 +1,27 @@
+row_no,slot_id,outcome,booking_ref,note
+367,,BAD_TIME,,Unreadable or invalid time range
+381,,BAD_DATE,,Unreadable date or recurrence
+383,,UNKNOWN_PITCH,,Unknown venue or court
+386,,BAD_DATE,,Unreadable date or recurrence
+391,,NEEDS_PHONE,,Invalid or missing phone
+399,,BAD_DATE,,Unreadable date or recurrence
+403,,UNKNOWN_PITCH,,Unknown venue or court
+424,,BAD_TIME,,Unreadable or invalid time range
+425,,UNKNOWN_PITCH,,Unknown venue or court
+429,,NEEDS_PHONE,,Invalid or missing phone
+433,,UNKNOWN_PITCH,,Unknown venue or court
+435,,NEEDS_PHONE,,Invalid or missing phone
+449,,NEEDS_PHONE,,Invalid or missing phone
+452,,NEEDS_PHONE,,Invalid or missing phone
+454,,NEEDS_PHONE,,Invalid or missing phone
+456,,BAD_TIME,,Unreadable or invalid time range
+470,,BAD_TIME,,Unreadable or invalid time range
+476,,BAD_TIME,,Unreadable or invalid time range
+478,,UNKNOWN_PITCH,,Unknown venue or court
+489,,BAD_TIME,,Unreadable or invalid time range
+501,,BAD_DATE,,Unreadable date or recurrence
+509,,NEEDS_PHONE,,Invalid or missing phone
+517,,BAD_DATE,,Unreadable date or recurrence
+518,,NEEDS_PHONE,,Invalid or missing phone
+519,,BAD_TIME,,Unreadable or invalid time range
+522,,BAD_DATE,,Unreadable date or recurrence

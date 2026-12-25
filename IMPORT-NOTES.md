@@ -1,0 +1,78 @@
+# Import notes
+
+## Full-register result
+
+```text
+Khelbaadi register import
+register rows 537
+report lines 717
+IMPORTED 541
+DUPLICATE 17
+CONFLICT_ONLINE 12
+CONFLICT_REGISTER 20
+PAST 73
+CLOSED 11
+CANCELLED 17
+BAD_DATE 6
+BAD_TIME 7
+UNKNOWN_PITCH 5
+NEEDS_PHONE 8
+imported value ₹6,80,300
+paid before import ₹2,32,200
+```
+
+## Unread rows for desk staff
+
+| Outcome | Rows |
+|---|---|
+| BAD_DATE | 381, 386, 399, 501, 517, 522 |
+| BAD_TIME | 367, 424, 456, 470, 476, 489, 519 |
+| UNKNOWN_PITCH | 383, 403, 425, 433, 478 |
+| NEEDS_PHONE | 391, 429, 435, 449, 452, 454, 509, 518 |
+
+## Customers to call
+
+| Row | Slot | Existing booking | Outcome |
+|---|---|---|---|
+| 20 | VN-C2-2026-12-25-13 | RG-0038-20261225-13 | CONFLICT_REGISTER |
+| 22 | VN-C1-2026-12-24-19 | RG-0036-20261224-19 | CONFLICT_REGISTER |
+| 118 | PL-F1-2026-12-29-07 | RG-0093-20261229-07 | CONFLICT_REGISTER |
+| 134 | VN-C2-2026-12-29-22 | RG-0115-20261229-22 | CONFLICT_REGISTER |
+| 172 | VN-C1-2027-01-01-21 | RG-0165-20270101-21 | CONFLICT_REGISTER |
+| 175 | PL-F1-2026-12-30-18 | RG-0130-20261230-18 | CONFLICT_REGISTER |
+| 180 | VN-C2-2026-12-15-07 | KB-8WCUUQ | CONFLICT_ONLINE |
+| 216 | RAU-F1-2027-01-13-07 | RG-0057-20270113-07 | CONFLICT_REGISTER |
+| 236 | VN-C1-2026-12-17-17 | KB-NTTCSJ | CONFLICT_ONLINE |
+| 242 | VN-C1-2027-01-10-07 | RG-0234-20270110-07 | CONFLICT_REGISTER |
+| 245 | VN-C1-2027-01-01-19 | RG-0250-20270101-19 | CONFLICT_REGISTER |
+| 288 | VN-C2-2026-12-27-17 | KB-4QDDDW | CONFLICT_ONLINE |
+| 292 | VN-C2-2027-01-13-17 | RG-0277-20270113-17 | CONFLICT_REGISTER |
+| 295 | RAU-F1-2026-12-15-17 | KB-38RM4G | CONFLICT_ONLINE |
+| 301 | VN-C2-2026-12-15-06 | RG-0180-20261215-06 | CONFLICT_REGISTER |
+| 304 | RAU-F1-2026-12-26-17 | KB-QMTL4J | CONFLICT_ONLINE |
+| 330 | VN-C2-2027-01-05-17 | RG-0323-20270105-17 | CONFLICT_REGISTER |
+| 334 | RAU-C1-2026-12-17-06 | KB-7ESE66 | CONFLICT_ONLINE |
+| 334 | RAU-C1-2026-12-24-06 | KB-FC79DP | CONFLICT_ONLINE |
+| 339 | VN-C2-2026-12-15-06 | RG-0180-20261215-06 | CONFLICT_REGISTER |
+| 349 | RAU-C1-2026-12-27-21 | KB-97E7XX | CONFLICT_ONLINE |
+| 378 | RAU-C1-2026-12-28-21 | KB-F4JA79 | CONFLICT_ONLINE |
+| 384 | RAU-F1-2026-12-23-06 | RG-0216-20261223-06 | CONFLICT_REGISTER |
+| 389 | RAU-C1-2026-12-26-20 | KB-CTNFL6 | CONFLICT_ONLINE |
+| 408 | RAU-F1-2026-12-18-07 | RG-0216-20261218-07 | CONFLICT_REGISTER |
+| 415 | VN-C2-2026-12-22-21 | KB-DM9AHM | CONFLICT_ONLINE |
+| 418 | RAU-F1-2027-01-08-06 | RG-0216-20270108-06 | CONFLICT_REGISTER |
+| 427 | RAU-C1-2026-12-17-17 | KB-YF79LG | CONFLICT_ONLINE |
+| 477 | RAU-F1-2027-01-01-21 | RG-0373-20270101-21 | CONFLICT_REGISTER |
+| 485 | RAU-F1-2027-01-06-06 | RG-0216-20270106-06 | CONFLICT_REGISTER |
+| 500 | VN-C1-2026-12-28-15 | RG-0044-20261228-15 | CONFLICT_REGISTER |
+| 506 | RAU-C1-2026-12-30-21 | RG-0512-20261230-21 | CONFLICT_REGISTER |
+
+## Three decisions
+
+- Dates are day-first and only documented formats are accepted; no guessing.
+- Earlier entered_at wins, not CSV row order; online bookings have priority.
+- Repeating rows expand into individual hours, while cancelled, closed and invalid slots are reported rather than silently imported.
+
+## Question for the owner
+
+If a previously imported register row is later cancelled or edited, should the importer remove the existing booking or should desk staff explicitly cancel it first? The present import does not silently remove bookings.

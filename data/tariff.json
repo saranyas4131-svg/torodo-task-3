@@ -1,0 +1,53 @@
+{
+  "season": "Winter 2026-27",
+  "validFrom": "2026-12-15",
+  "validTo": "2027-02-28",
+  "bands": [
+    {
+      "name": "morning",
+      "from": 6,
+      "to": 9
+    },
+    {
+      "name": "day",
+      "from": 9,
+      "to": 17
+    },
+    {
+      "name": "evening",
+      "from": 17,
+      "to": 23
+    },
+    {
+      "name": "late",
+      "from": 23,
+      "to": 24
+    }
+  ],
+  "pricesPaise": {
+    "box_cricket": {
+      "morning": 70000,
+      "day": 80000,
+      "evening": 140000,
+      "late": 100000
+    },
+    "football_5": {
+      "morning": 90000,
+      "day": 100000,
+      "evening": 160000,
+      "late": 100000
+    }
+  },
+  "surchargePaise": 20000,
+  "surchargeWeekdays": [
+    "Sat",
+    "Sun"
+  ],
+  "surchargeDates": [
+    "2026-12-25",
+    "2026-12-27",
+    "2026-12-31",
+    "2027-01-01",
+    "2027-01-26"
+  ]
+}

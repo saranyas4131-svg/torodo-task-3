@@ -1,0 +1,23 @@
+name: tests
+
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Provided tests and your tests
+        run: npm test
+      - name: Import the full register into a fresh database
+        run: npm run import -- data/register-export.csv --fresh
+      - name: The committed report and summary match this run
+        run: |
+          git status --porcelain output/
+          test -z "$(git status --porcelain output/)"

@@ -1,0 +1,13 @@
+row_no,slot_id,outcome,booking_ref,note
+914,,UNKNOWN_PITCH,,Unknown venue or court
+915,,BAD_DATE,,Unreadable date or recurrence
+916,,BAD_TIME,,Unreadable or invalid time range
+919,,NEEDS_PHONE,,Invalid or missing phone
+927,,UNKNOWN_PITCH,,Unknown venue or court
+928,,BAD_TIME,,Unreadable or invalid time range
+931,,NEEDS_PHONE,,Invalid or missing phone
+932,,BAD_DATE,,Unreadable date or recurrence
+933,,UNKNOWN_PITCH,,Unknown venue or court
+934,,BAD_TIME,,Unreadable or invalid time range
+940,,BAD_DATE,,Unreadable date or recurrence
+942,,BAD_DATE,,Unreadable date or recurrence

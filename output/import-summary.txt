@@ -1,0 +1,16 @@
+Khelbaadi register import
+register rows 537
+report lines 717
+IMPORTED 541
+DUPLICATE 17
+CONFLICT_ONLINE 12
+CONFLICT_REGISTER 20
+PAST 73
+CLOSED 11
+CANCELLED 17
+BAD_DATE 6
+BAD_TIME 7
+UNKNOWN_PITCH 5
+NEEDS_PHONE 8
+imported value ₹6,80,300
+paid before import ₹2,32,200

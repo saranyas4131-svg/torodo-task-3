@@ -1,0 +1,16 @@
+{
+  "name": "khelbaadi-desk",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Desk register import and front-desk day sheet for Khelbaadi Turfs (fictional). Torodo Full Stack Development, Task 3.",
+  "engines": {
+    "node": ">=22.13"
+  },
+  "scripts": {
+    "start": "node --disable-warning=ExperimentalWarning server.js",
+    "demo": "node --disable-warning=ExperimentalWarning server.js --now=2026-12-19T18:20:00+05:30",
+    "test": "node --disable-warning=ExperimentalWarning --test \"test/*.test.js\"",
+    "import": "node --disable-warning=ExperimentalWarning tools/import-register.js"
+  }
+}
